@@ -60,7 +60,7 @@ export default function AdSlot({ format = "banner", slot, className }: Props) {
     try {
       const ads = window.adsbygoogle || (window.adsbygoogle = []);
       ads.push({
-        google_ad_client: process.env.NEXT_PUBLIC_ADSENSE_CLIENT ?? "",
+        google_ad_client: "ca-pub-7274710287377352",
         google_ad_slot: slot,
         google_ad_format: "auto",
         google_ad_full_width_responsive: "true",

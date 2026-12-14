@@ -3,9 +3,9 @@ export const siteConfig = {
   shortName: "协议库",
   description:
     "全球与中国前 10 品牌监护仪、麻醉机的通讯协议说明，含帧格式、数据字典、报文示例，以及 C# 与 Java 连接示例代码。",
-  url: "https://www.removewatermarker.com",
+  url: "https://monitor.zorezoro.com",
   locale: "zh_CN",
-  publisher: "removewatermarker.com",
+  publisher: "monitor.zorezoro.com",
   email: "contact@removewatermarker.com",
 } as const;
 

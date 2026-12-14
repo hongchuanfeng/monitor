@@ -71,7 +71,7 @@ NEXT_PUBLIC_ADSENSE_CLIENT=ca-pub-0000000000000000
 | 表单项 | 填写内容 |
 | --- | --- |
 | 网站名称 | 监护仪与麻醉机通讯协议文档 |
-| 网站地址 | `https://www.removewatermarker.com` |
+| 网站地址 | `https://monitor.zorezoro.com` |
 | 网站类别 | 「技术文档 / 编程与开发」或最接近的选项 |
 | 运营方式 | 「我使用自己的内容」 |
 

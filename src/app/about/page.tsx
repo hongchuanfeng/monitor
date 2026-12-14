@@ -54,7 +54,7 @@ export default function AboutPage() {
 
           <h2>运营主体</h2>
           <p>
-            本站由 removewatermarker.com 运营，用于分享技术资料并为开发者提供工具入口。站点内容以技术文档为主，通过页面底部与页脚区域展示少量第三方广告。
+            本站由 monitor.zorezoro.com 运营，用于分享技术资料并为开发者提供工具入口。站点内容以技术文档为主，通过页面底部与页脚区域展示少量第三方广告。
           </p>
 
           <h2>联系我们</h2>

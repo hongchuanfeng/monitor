@@ -9,7 +9,7 @@
 
 | # | 检查项 | 判定标准 | 状态 |
 | --- | --- | --- | --- |
-| 1 | 域名已解析并可访问 | `https://www.removewatermarker.com` 返回 200 | ☐ |
+| 1 | 域名已解析并可访问 | `https://monitor.zorezoro.com` 返回 200 | ☐ |
 | 2 | 已启用 HTTPS | 浏览器地址栏显示锁标志，无「不安全」警告 | ☐ |
 | 3 | HTTP 自动跳转 HTTPS | 访问 `http://` 自动跳转到 `https://` | ☐ |
 | 4 | 使用自有域名 | 非 AdSense 提供的子域名 | ☐ |
@@ -59,7 +59,7 @@ AdSense 对「薄内容站」的审核较为严格。本站当前内容量：
 ## 四、SEO 基础
 
 - [ ] `sitemap.xml` 存在，且收录首页、全部协议页、代码示例页与静态页面
-- [ ] `robots.txt` 存在，且声明了 `Sitemap: https://www.removewatermarker.com/sitemap.xml`
+- [ ] `robots.txt` 存在，且声明了 `Sitemap: https://monitor.zorezoro.com/sitemap.xml`
 - [ ] 每个页面有唯一的 `title` 与 `description`
 - [ ] 每页有 `<link rel="canonical">`，指向自身规范地址
 - [ ] 每页有 Open Graph 标签（`og:title` / `og:description` / `og:url` / `og:type`）
@@ -107,7 +107,7 @@ AdSense 对「薄内容站」的审核较为严格。本站当前内容量：
 ## 七、提交申请
 
 1. 登录 [Google AdSense](https://adsense.google.com)
-2. 「添加网站」→ 输入 `www.removewatermarker.com`
+2. 「添加网站」→ 输入 `monitor.zorezoro.com`
 3. 选择「通过 AdSense 展示广告」；如同时使用 Analytics，选择关联的 Analytics 账号
 4. 按提示配置广告代码：站点已通过 `NEXT_PUBLIC_ADSENSE_CLIENT` 环境变量自动注入，
    无需手动改代码
